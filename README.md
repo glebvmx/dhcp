@@ -13,7 +13,7 @@ One library can expose two distinct decoders without treating the IPv6 wire form
 
 ## First acceptance case
 
-Place 00 35 01 01 ff after a valid DHCPv4 cookie. Expect Pad, DHCPDISCOVER and End. Truncate immediately after the option length. Reject it without reading beyond the input. A DHCPv6 relay message has a distinct envelope.
+Pass 00 35 01 01 ff to the DHCPv4 option decoder in isolation. This fixture tests option framing only and makes no claim about a conforming full message. Expect Pad, DHCPDISCOVER and End. Truncate immediately after the option length. Reject it without reading beyond the input. A DHCPv6 relay message has a distinct envelope.
 
 ## Qedran
 
