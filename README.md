@@ -7,7 +7,7 @@
 
 One library can expose two distinct decoders without treating the IPv6 wire format as an extension of the IPv4 header.
 
-**Planning stage.** This repository describes a proposed library for [Qedran](https://github.com/glebvmx/rattler). It has no executable, checked protocol proofs or release.
+**Planning stage.** This repository describes a proposed library for [Qedran](https://github.com/glebvmx/qedran). It has no executable, checked protocol proofs or release.
 
 [Design](DESIGN.md) · [Roadmap](ROADMAP.md) · [Proof goals](PROOFS.md) · [RFC scope](docs/RFC.md) · [Next task](HANDOFF.md)
 
@@ -21,4 +21,4 @@ Pass 00 35 01 01 ff to the DHCPv4 option decoder in isolation. This fixture test
 
 AnTT checks individual properties against explicit models and assumptions. The language's positioning makes no claim of full compiler correctness or verification of this design.
 
-[Apache-2.0](LICENSE) · [Brand guide](https://github.com/glebvmx/rattler/blob/main/BRAND.md)
+[Apache-2.0](LICENSE) · [Brand guide](https://github.com/glebvmx/qedran/blob/main/BRAND.md)
